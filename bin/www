@@ -13,7 +13,7 @@ var http = require('http');
  * ★サーバ(共有VPS)で動かす場合は、'3000' を自分に割り当てられたポート番号に変更する
  */
 
-var port = normalizePort(process.env.PORT || '3000');
+var port = normalizePort(process.env.PORT || '30038');
 app.set('port', port);
 
 /**
